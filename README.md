@@ -44,12 +44,14 @@
 | [**uoft-act240-fm-helper**](https://github.com/TurkeyKai/uoft-act240-fm-helper) | ACT240 / SOA Exam FM | Interest conversions, annuities, loan amortization schedules, Exam FM drills & offline calculator |
 | [**uoft-act247-life-contingencies-helper**](https://github.com/TurkeyKai/uoft-act247-life-contingencies-helper) | ACT247 / ACT348 | Makeham survival tables, UDD/CF fractional ages, prospective & Thiele reserves, joint-life |
 | [**uoft-sta257-exam-p-probability-helper**](https://github.com/TurkeyKai/uoft-sta257-exam-p-probability-helper) | STA257 / STA261 / Exam P | Distributions, Bayes updater, deductible/limit/coinsurance LER calculator & Exam P drills |
+| [**uoft-act349-risk-theory-credibility-helper**](https://github.com/TurkeyKai/uoft-act349-risk-theory-credibility-helper) | ACT349 / Risk Theory | Panjer recursion collective risk, Cramér-Lundberg ruin bounds & Classical / Bühlmann credibility |
 
-#### Category D — Personal Website & Daily Student Workbench
+#### Category D — Personal Website & Standalone Daily Student App
 | Resource | Description | Link |
 | :--- | :--- | :--- |
+| **UofT Actuary Studio (Standalone PWA)** | Installable offline-ready student OS: UofT 4.0 GPA + CR/NCR, BA II Plus Pro, SOA Hub, Pomodoro & `⌘K` | [Live App](https://turkeykai.github.io/uoft-actuary-studio/) · [GitHub Repo](https://github.com/TurkeyKai/uoft-actuary-studio) |
 | **Personal Portfolio Website** | Warm-toned trilingual (EN / 中文 / FR) portfolio, resume & filterable project hub | [turkeykai.github.io](https://turkeykai.github.io) |
-| **UofT Actuarial Daily Toolkit** | 6-in-1 live workbench: Official UofT 4.0 GPA, Final Exam Needed, TVM Solver, SOA Countdown, Pomodoro & DDL Board | [turkeykai.github.io/tools.html](https://turkeykai.github.io/tools.html) |
+| **Embedded Website Toolkit** | Quick 6-in-1 actuarial student tools embedded inside portfolio site | [turkeykai.github.io/tools.html](https://turkeykai.github.io/tools.html) |
 
 ---
 
