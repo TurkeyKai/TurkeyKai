@@ -23,22 +23,29 @@
 
 ### 🗂️ Categorized Open-Source Portfolio
 
-#### Category A — Practical Quantitative Finance & Desk Tools
+#### Category A — Automation, AI Agents (MCP) & Trading Workflows
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**sec-edgar-filing-watcher**](https://github.com/TurkeyKai/sec-edgar-filing-watcher) | SEC EDGAR Alert Pipeline | Official EDGAR 10-K/8-K/Form 4/13F watcher, SQLite dedup, Discord/Slack webhooks & `.ics` calendar |
+| [**quant-research-mcp-server**](https://github.com/TurkeyKai/quant-research-mcp-server) | AI Agent MCP Infrastructure | Zero-dependency JSON-RPC 2.0 MCP server for Claude/Cursor: CSV look-ahead auditor, macro `.ics` & log review |
+| [**trade-journal-and-alert-bot**](https://github.com/TurkeyKai/trade-journal-and-alert-bot) | Trade Journal & Alert Bot | Local SQLite trade/thesis log, mistake tracker, price threshold webhook alerts & warm HTML dashboard |
 | [**tk-quant-terminal**](https://github.com/TurkeyKai/tk-quant-terminal) | Live Quant & Risk Terminal | Streamlit dashboard with VWAP, Z-Score momentum, Kelly Criterion & parametric VaR |
+
+#### Category B — Practical Quantitative Finance & Desk Tools
+| Repository | Focus | Highlights |
+| :--- | :--- | :--- |
 | [**quant-backtest-tearsheet**](https://github.com/TurkeyKai/quant-backtest-tearsheet) | Strategy Backtesting & Tearsheet | Zero look-ahead next-bar execution, costs/slippage, Sharpe/Sortino/Calmar & SVG tearsheets |
 | [**portfolio-optimizer-risk-parity**](https://github.com/TurkeyKai/portfolio-optimizer-risk-parity) | Multi-Asset Allocation & Rebalancing | Ledoit-Wolf shrinkage, Max-Sharpe, Risk Parity (ERC), Black-Litterman & BUY/SELL trade sheets |
 | [**fixed-income-bond-analytics**](https://github.com/TurkeyKai/fixed-income-bond-analytics) | Fixed Income & ALM Immunization | YTM, Duration, Convexity, DV01, Z-Spread, Key Rate Durations & Redington Immunization |
 
-#### Category B — Actuarial Science & Derivatives Pricing Engines
+#### Category C — Actuarial Science & Derivatives Pricing Engines
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**actuarial-loss-reserving-engine**](https://github.com/TurkeyKai/actuarial-loss-reserving-engine) | P&C Loss Reserving & Solvency II | Exact Mack (1993) Chain-Ladder SE, Bornhuetter-Ferguson, Cape Cod & ODP Bootstrap VaR/TVaR |
 | [**stochastic-vol-surface-pricer**](https://github.com/TurkeyKai/stochastic-vol-surface-pricer) | Derivatives & Stochastic Volatility | BSM 1st/2nd-order Greeks, SABR smile calibration, Heston Fourier & Antithetic MC, CRR American |
 | [**economic-scenario-risk-lab**](https://github.com/TurkeyKai/economic-scenario-risk-lab) | ESG & Life ALM Solvency | Nelson-Siegel-Svensson yield curve, Vasicek/CIR short rates, Gompertz-Makeham & 20Y ALM ruin |
 
-#### Category C — UofT Actuarial Science & SOA Beginner-Friendly Study Helpers (EN + 中文)
+#### Category D — UofT Actuarial Science & SOA Beginner-Friendly Study Helpers (EN + 中文)
 | Repository | UofT Course / Exam | Interactive Toolkit |
 | :--- | :--- | :--- |
 | [**uoft-act240-fm-helper**](https://github.com/TurkeyKai/uoft-act240-fm-helper) | ACT240 / SOA Exam FM | Interest conversions, annuities, loan amortization schedules, Exam FM drills & offline calculator |
@@ -46,7 +53,7 @@
 | [**uoft-sta257-exam-p-probability-helper**](https://github.com/TurkeyKai/uoft-sta257-exam-p-probability-helper) | STA257 / STA261 / Exam P | Distributions, Bayes updater, deductible/limit/coinsurance LER calculator & Exam P drills |
 | [**uoft-act349-risk-theory-credibility-helper**](https://github.com/TurkeyKai/uoft-act349-risk-theory-credibility-helper) | ACT349 / Risk Theory | Panjer recursion collective risk, Cramér-Lundberg ruin bounds & Classical / Bühlmann credibility |
 
-#### Category D — Personal Website & Standalone Daily Student App
+#### Category E — Personal Website & Standalone Daily Student App
 | Resource | Description | Link |
 | :--- | :--- | :--- |
 | **UofT Actuary Studio (Standalone PWA)** | Installable offline-ready student OS: UofT 4.0 GPA + CR/NCR, BA II Plus Pro, SOA Hub, Pomodoro & `⌘K` | [Live App](https://turkeykai.github.io/uoft-actuary-studio/) · [GitHub Repo](https://github.com/TurkeyKai/uoft-actuary-studio) |
