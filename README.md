@@ -26,6 +26,8 @@
 #### Category A — Automation, AI Agents (MCP) & Trading Workflows
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**tfsa-etf-smart-advisor**](https://github.com/TurkeyKai/tfsa-etf-smart-advisor) | Family & Friends TFSA ETF Advisor | 21 Canadian TSX ETFs across 4 life scenarios (Family Steady, Student DCA, Tax-Free Dividend, Quant Pro) · [Live App](https://turkeykai.github.io/tfsa-etf-smart-advisor/) |
+| [**mac-quant-auto-analyst**](https://github.com/TurkeyKai/mac-quant-auto-analyst) | Autonomous Mac Quant Daemon | Long-running self-evaluating quant analyst with adaptive weights, SQLite memory, macOS notifications & `launchd` |
 | [**sec-edgar-filing-watcher**](https://github.com/TurkeyKai/sec-edgar-filing-watcher) | SEC EDGAR Alert Pipeline | Official EDGAR 10-K/8-K/Form 4/13F watcher, SQLite dedup, Discord/Slack webhooks & `.ics` calendar |
 | [**quant-research-mcp-server**](https://github.com/TurkeyKai/quant-research-mcp-server) | AI Agent MCP Infrastructure | Zero-dependency JSON-RPC 2.0 MCP server for Claude/Cursor: CSV look-ahead auditor, macro `.ics` & log review |
 | [**trade-journal-and-alert-bot**](https://github.com/TurkeyKai/trade-journal-and-alert-bot) | Trade Journal & Alert Bot | Local SQLite trade/thesis log, mistake tracker, price threshold webhook alerts & warm HTML dashboard |
