@@ -21,7 +21,7 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (63 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (73 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
@@ -31,6 +31,8 @@
 | [**svi-implied-vol-surface-lab**](https://github.com/TurkeyKai/svi-implied-vol-surface-lab) | Gatheral Raw SVI Vol Surface | Nelder-Mead Raw SVI smile calibration, Durrleman butterfly & calendar arbitrage checks & warm SVG report |
 | [**limit-order-book-ofi-sim**](https://github.com/TurkeyKai/limit-order-book-ofi-sim) | LOB Matching & Market Making | Price-Time Priority LOB, Micro-Price, Order Flow Imbalance (OFI) & Avellaneda-Stoikov inventory skew |
 | [**almgren-chriss-optimal-execution-sim**](https://github.com/TurkeyKai/almgren-chriss-optimal-execution-sim) | Optimal Execution & IS Frontier | Exact Almgren-Chriss (2000) liquidation trajectory vs TWAP & U-shaped VWAP with Implementation Shortfall SVG |
+| [**crypto-funding-rate-arb-sim**](https://github.com/TurkeyKai/crypto-funding-rate-arb-sim) | Delta-Neutral Funding Carry | Spot vs perpetual swap 8h funding-rate carry backtester with fees, leverage efficiency, APR & Sharpe |
+| [**barrier-option-dupire-mc-lab**](https://github.com/TurkeyKai/barrier-option-dupire-mc-lab) | Exotic Barrier Options & Bridge MC | Exact Reiner-Rubinstein closed-form + Brownian-bridge continuous MC with In-Out Parity verification |
 | [**kalman-pairs-stat-arb**](https://github.com/TurkeyKai/kalman-pairs-stat-arb) | Kalman Filter Pairs Trading | 2D state-space dynamic hedge ratio $\beta_t$, OU half-life, Hurst exponent, zero-lookahead backtester |
 | [**earnings-vrp-implied-move-scanner**](https://github.com/TurkeyKai/earnings-vrp-implied-move-scanner) | Earnings Volatility & VRP Scanner | ATM straddle implied move vs history, Yang-Zhang RV30, term-structure inversion & action tiers |
 
@@ -52,6 +54,7 @@
 | [**hmm-market-regime-detector**](https://github.com/TurkeyKai/hmm-market-regime-detector) | Gaussian HMM Market Regimes | Pure-Python 2-state Baum-Welch EM + Viterbi decoding separating Calm Bull vs High-Vol Crisis regimes |
 | [**cds-hazard-curve-bootstrapper**](https://github.com/TurkeyKai/cds-hazard-curve-bootstrapper) | CDS Hazard-Rate Bootstrapper | Piecewise-constant hazard rates $\lambda_i$, survival curve $S(t)$, RPV01, upfront MTM & CS01 sensitivity |
 | [**counterparty-cva-pfe-xva-engine**](https://github.com/TurkeyKai/counterparty-cva-pfe-xva-engine) | Counterparty Credit Risk (XVA) | Monte Carlo IRS Expected Exposure (EE), EPE, 95% PFE, unilateral CVA & bilateral DVA with hump profile SVG |
+| [**convertible-bond-tree-pricer**](https://github.com/TurkeyKai/convertible-bond-tree-pricer) | Hybrid Convertible Bond Tree | Tsiveriotis-Fernandes binomial tree splitting equity & credit components with call/put, delta & CS01 |
 
 #### Category C — Actuarial Science, IFRS 17, Pensions, Reinsurance & Derivatives
 | Repository | Focus | Highlights |
@@ -66,6 +69,9 @@
 | [**ifrs9-ecl-credit-loss-engine**](https://github.com/TurkeyKai/ifrs9-ecl-credit-loss-engine) | IFRS 9 Stage 1/2/3 ECL + LM Studio | Multi-scenario PD×LGD×EAD discounted ECL engine, SICR staging & local LM Studio Audit Committee memo |
 | [**variable-annuity-gmdb-pricer**](https://github.com/TurkeyKai/variable-annuity-gmdb-pricer) | Variable Annuity GMDB & CTE | Stochastic Return-of-Premium vs Annual Ratchet GMDB rider valuation, fair fee (bps) & CTE70/CTE90 reserves |
 | [**parametric-weather-insurance-pricer**](https://github.com/TurkeyKai/parametric-weather-insurance-pricer) | Parametric Weather + LM Studio | Heat CDD, Prairie Drought & Hurricane Wind index contracts, Rate-on-Line (RoL) & local LM Studio brief |
+| [**cat-bond-wang-transform-pricer**](https://github.com/TurkeyKai/cat-bond-wang-transform-pricer) | Catastrophe Bonds (ILS) Pricing | Compound Poisson-Pareto ILS tranches priced via Wang (2000) Distortion Transform & Lane Financial spreads |
+| [**reinsurance-treaty-stack-optimizer**](https://github.com/TurkeyKai/reinsurance-treaty-stack-optimizer) | Multi-Layer Reinsurance Stack | Quota Share + Per-Risk XoL (paid reinstatements) + Aggregate Stop-Loss optimizing Net 1-in-100Y VaR/TVaR |
+| [**workers-comp-experience-mod-lab**](https://github.com/TurkeyKai/workers-comp-experience-mod-lab) | NCCI Workers' Comp E-Mod | Exact NCCI primary/excess split-point E-Mod formula, 70% medical-only ERA & frequency-vs-severity analysis |
 | [**evt-catastrophe-reinsurance-pricer**](https://github.com/TurkeyKai/evt-catastrophe-reinsurance-pricer) | EVT Catastrophe & XoL Reinsurance | Peaks-Over-Threshold GPD MLE, 1-in-100/250Y return levels, Excess-of-Loss (XoL) layers & Rol pricing |
 | [**actuarial-loss-reserving-engine**](https://github.com/TurkeyKai/actuarial-loss-reserving-engine) | P&C Loss Reserving & Solvency II | Exact Mack (1993) Chain-Ladder SE, Bornhuetter-Ferguson, Cape Cod & ODP Bootstrap VaR/TVaR |
 | [**actuarial-mortality-lee-carter**](https://github.com/TurkeyKai/actuarial-mortality-lee-carter) | Stochastic Mortality & Longevity | Pure-Python SVD Lee-Carter calibration, $\kappa_t$ fan chart, $e_{65}$ projection & annuity longevity shock |
@@ -84,6 +90,10 @@
 | [**canadian-ontario-tax-rrsp-optimizer**](https://github.com/TurkeyKai/canadian-ontario-tax-rrsp-optimizer) | Canada/Ontario Tax + LM Studio | Federal + Ontario progressive brackets, Ontario Surtax, FHSA/RRSP refund optimizer & local LM Studio brief |
 | [**canadian-resp-cesg-education-planner**](https://github.com/TurkeyKai/canadian-resp-cesg-education-planner) | Canadian RESP/CESG + LM Studio | CRA $50k RESP & 20% CESG ($7,200 cap) optimizer comparing annual vs front-loading + local LM Studio brief |
 | [**lm-studio-actuarial-code-reviewer**](https://github.com/TurkeyKai/lm-studio-actuarial-code-reviewer) | Local LM Studio Code Auditor | Python `ast` static auditor for actuarial/quant pitfalls (float `==`, unseeded MC) + local LM Studio review |
+| [**lm-studio-reinsurance-treaty-auditor**](https://github.com/TurkeyKai/lm-studio-reinsurance-treaty-auditor) | Local LM Studio Treaty Auditor | Audits reinsurance slips for Hours Clauses (`72h`/`168h`), Reinstatements, Sunset & silent-cyber gaps |
+| [**lm-studio-fnol-claims-classifier**](https://github.com/TurkeyKai/lm-studio-fnol-claims-classifier) | Local LM Studio FNOL Triage | Classifies messy FNOL shorthand notes into P&C reserving lines (`AUTO_BI`–`COMM_LIAB`) & initial reserves |
+| [**lm-studio-actuarial-asop-checker**](https://github.com/TurkeyKai/lm-studio-actuarial-asop-checker) | Local LM Studio ASOP/CIA Audit | Checks actuarial valuation memos against 6 ASOP 41/23/25/56 & CIA pillars + local LM Studio peer review |
+| [**canadian-cpp-oas-timing-optimizer**](https://github.com/TurkeyKai/canadian-cpp-oas-timing-optimizer) | Canadian CPP/OAS + LM Studio | Exact CRA CPP (60–70) & OAS (65–70 + 15% clawback) actuarial PV@60 optimizer + local LM Studio coaching |
 | [**lm-studio-actuarial-claims-copilot**](https://github.com/TurkeyKai/lm-studio-actuarial-claims-copilot) | Local LM Studio Claims Triage | Automated P&C claims severity/fraud triage, reserve range estimation & local LM Studio adjuster memos |
 | [**lm-studio-financial-rag-analyst**](https://github.com/TurkeyKai/lm-studio-financial-rag-analyst) | Local LM Studio Financial RAG | Zero-dependency Okapi BM25 retriever over 10-K/earnings excerpts with local LM Studio grounded Q&A |
 | [**trading-agents-risk-committee**](https://github.com/TurkeyKai/trading-agents-risk-committee) | Multi-Agent Trading Risk Committee | 4 specialist quant/risk agents + local LM Studio Investment Committee Chair synthesis & vote audit |
