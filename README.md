@@ -21,7 +21,7 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (51 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (57 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
@@ -47,6 +47,9 @@
 | [**fixed-income-bond-analytics**](https://github.com/TurkeyKai/fixed-income-bond-analytics) | Fixed Income & ALM Immunization | YTM, Duration, Convexity, DV01, Z-Spread, Key Rate Durations & Redington Immunization |
 | [**treasury-yield-curve-pca-lab**](https://github.com/TurkeyKai/treasury-yield-curve-pca-lab) | Treasury Yield Curve PCA | Pure-Python Jacobi PCA (Level, Slope, Curvature) & PCA-neutral 2s5s10s butterfly DV01 hedge weights |
 | [**kelly-criterion-position-sizer**](https://github.com/TurkeyKai/kelly-criterion-position-sizer) | Fractional & Multi-Asset Kelly | Binary-event edge sizing, continuous-time $\Sigma^{-1}\mu$ Kelly & Monte Carlo growth vs drawdown frontier |
+| [**hierarchical-risk-parity-hrp-lab**](https://github.com/TurkeyKai/hierarchical-risk-parity-hrp-lab) | Hierarchical Risk Parity (HRP) | López de Prado correlation-distance clustering, quasi-diagonalization & recursive bisection allocation |
+| [**hmm-market-regime-detector**](https://github.com/TurkeyKai/hmm-market-regime-detector) | Gaussian HMM Market Regimes | Pure-Python 2-state Baum-Welch EM + Viterbi decoding separating Calm Bull vs High-Vol Crisis regimes |
+| [**cds-hazard-curve-bootstrapper**](https://github.com/TurkeyKai/cds-hazard-curve-bootstrapper) | CDS Hazard-Rate Bootstrapper | Piecewise-constant hazard rates $\lambda_i$, survival curve $S(t)$, RPV01, upfront MTM & CS01 sensitivity |
 
 #### Category C — Actuarial Science, IFRS 17, Pensions, Reinsurance & Derivatives
 | Repository | Focus | Highlights |
@@ -58,6 +61,7 @@
 | [**solvency-ii-scr-capital-aggregator**](https://github.com/TurkeyKai/solvency-ii-scr-capital-aggregator) | Solvency II BSCR + LM Studio | EIOPA Standard Formula correlation-matrix BSCR aggregator, diversification benefit & local LM Studio ORSA memo |
 | [**telematics-ubi-auto-pricing-lab**](https://github.com/TurkeyKai/telematics-ubi-auto-pricing-lab) | UBI Auto Telematics + LM Studio | Driving behavior risk scorer, Bühlmann credibility ($Z$) renewal pricing & local LM Studio underwriting brief |
 | [**health-insurance-pmpm-capitation-lab**](https://github.com/TurkeyKai/health-insurance-pmpm-capitation-lab) | Health Actuarial PMPM & AV | Utilization × unit-cost PMPM capitation, Bronze/Silver/Gold/Platinum Actuarial Value & specific stop-loss pricing |
+| [**ifrs9-ecl-credit-loss-engine**](https://github.com/TurkeyKai/ifrs9-ecl-credit-loss-engine) | IFRS 9 Stage 1/2/3 ECL + LM Studio | Multi-scenario PD×LGD×EAD discounted ECL engine, SICR staging & local LM Studio Audit Committee memo |
 | [**evt-catastrophe-reinsurance-pricer**](https://github.com/TurkeyKai/evt-catastrophe-reinsurance-pricer) | EVT Catastrophe & XoL Reinsurance | Peaks-Over-Threshold GPD MLE, 1-in-100/250Y return levels, Excess-of-Loss (XoL) layers & Rol pricing |
 | [**actuarial-loss-reserving-engine**](https://github.com/TurkeyKai/actuarial-loss-reserving-engine) | P&C Loss Reserving & Solvency II | Exact Mack (1993) Chain-Ladder SE, Bornhuetter-Ferguson, Cape Cod & ODP Bootstrap VaR/TVaR |
 | [**actuarial-mortality-lee-carter**](https://github.com/TurkeyKai/actuarial-mortality-lee-carter) | Stochastic Mortality & Longevity | Pure-Python SVD Lee-Carter calibration, $\kappa_t$ fan chart, $e_{65}$ projection & annuity longevity shock |
@@ -72,6 +76,8 @@
 | [**lm-studio-insurance-underwriting-copilot**](https://github.com/TurkeyKai/lm-studio-insurance-underwriting-copilot) | Local LM Studio Life Underwriting | Numerical rating debit/credit Table A–H engine, risk-loaded term premiums & local LM Studio UW memos |
 | [**lm-studio-personal-budget-auditor**](https://github.com/TurkeyKai/lm-studio-personal-budget-auditor) | Local LM Studio Personal CFO | Privacy-first Canadian bank CSV categorizer, subscription leak detector, 50/30/20 & local LM Studio brief |
 | [**lm-studio-actuarial-sql-analyst**](https://github.com/TurkeyKai/lm-studio-actuarial-sql-analyst) | Local LM Studio NL-to-SQL | Privacy-first natural-language-to-SQL actuarial SQLite portfolio analyst with read-only `SELECT` safety guard |
+| [**lm-studio-policy-wording-auditor**](https://github.com/TurkeyKai/lm-studio-policy-wording-auditor) | Local LM Studio Policy Auditor | Extracts limits, deductibles, waiting periods & exclusions (flood/cyber/quake) + local LM Studio gap memo |
+| [**canadian-ontario-tax-rrsp-optimizer**](https://github.com/TurkeyKai/canadian-ontario-tax-rrsp-optimizer) | Canada/Ontario Tax + LM Studio | Federal + Ontario progressive brackets, Ontario Surtax, FHSA/RRSP refund optimizer & local LM Studio brief |
 | [**lm-studio-actuarial-claims-copilot**](https://github.com/TurkeyKai/lm-studio-actuarial-claims-copilot) | Local LM Studio Claims Triage | Automated P&C claims severity/fraud triage, reserve range estimation & local LM Studio adjuster memos |
 | [**lm-studio-financial-rag-analyst**](https://github.com/TurkeyKai/lm-studio-financial-rag-analyst) | Local LM Studio Financial RAG | Zero-dependency Okapi BM25 retriever over 10-K/earnings excerpts with local LM Studio grounded Q&A |
 | [**trading-agents-risk-committee**](https://github.com/TurkeyKai/trading-agents-risk-committee) | Multi-Agent Trading Risk Committee | 4 specialist quant/risk agents + local LM Studio Investment Committee Chair synthesis & vote audit |
