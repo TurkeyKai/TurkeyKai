@@ -21,7 +21,7 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (73 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (79 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
@@ -40,6 +40,8 @@
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**garch-gjr-volatility-forecaster**](https://github.com/TurkeyKai/garch-gjr-volatility-forecaster) | GARCH(1,1) & GJR-GARCH Volatility | Pure-Python QML Nelder-Mead solver, leverage effect $\gamma$, multi-horizon term structure & 99% VaR/ES |
+| [**backtest-overfit-pbo-auditor**](https://github.com/TurkeyKai/backtest-overfit-pbo-auditor) | Backtest Overfitting PBO + LM Studio | CSCV Probability of Backtest Overfitting (PBO), Deflated Sharpe Ratio (DSR), Block Bootstrap & LM Studio |
+| [**black-litterman-cvar-allocator**](https://github.com/TurkeyKai/black-litterman-cvar-allocator) | Black-Litterman + CVaR + LM Studio | Equilibrium prior $\Pi$, Bayesian investor views posterior, 95% CVaR tail-risk optimizer & LM Studio brief |
 | [**fama-french-factor-attribution**](https://github.com/TurkeyKai/fama-french-factor-attribution) | Fama-French 5-Factor + LM Studio | Pure-Python OLS attribution ($\alpha$, Mkt, SMB, HML, RMW, CMA), $t$-stats, $R^2$ & local LM Studio memo |
 | [**copula-tail-risk-var-engine**](https://github.com/TurkeyKai/copula-tail-risk-var-engine) | Copula Tail-Dependence VaR/ES | Gaussian, Student-$t$ & Clayton copulas, tail dependence $\lambda_L$, 99% VaR/ES & LM Studio risk brief |
 | [**credit-default-merton-radar**](https://github.com/TurkeyKai/credit-default-merton-radar) | Structural Credit & Default Radar | Merton/KMV Distance-to-Default solver, Altman Z-Score, implied spreads & Basel Vasicek 99.9% Credit VaR |
@@ -60,6 +62,8 @@
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**ifrs17-life-csm-projection-engine**](https://github.com/TurkeyKai/ifrs17-life-csm-projection-engine) | IFRS 17 BBA / CSM Roll-Forward | BEL, Risk Adjustment, Contractual Service Margin (CSM) roll-forward, onerous loss component & LM Studio |
+| [**life-contingencies-sult-fpt-lab**](https://github.com/TurkeyKai/life-contingencies-sult-fpt-lab) | SOA SULT & FPT Life Reserves | Exact SULT Makeham mortality, Woolhouse $m$-thly annuities, NLP vs Full Preliminary Term & Thiele check |
+| [**actuarial-ruin-theory-cramer-lundberg**](https://github.com/TurkeyKai/actuarial-ruin-theory-cramer-lundberg) | Cramér-Lundberg Ruin & Panjer | Lundberg adjustment coefficient $R$, exact Exponential ruin, Panjer recursion & XoL reinsurance MC |
 | [**pension-db-funding-alm-simulator**](https://github.com/TurkeyKai/pension-db-funding-alm-simulator) | DB Pension PBO & ALM Glidepath | Projected Benefit Obligation (PBO), funding ratio, stochastic 15Y Monte Carlo fan chart & LDI glidepath |
 | [**survival-kaplan-meier-cox-actuary**](https://github.com/TurkeyKai/survival-kaplan-meier-cox-actuary) | Actuarial Survival & Policy Lapse | Kaplan-Meier (Greenwood 95% CI), Nelson-Aalen, Mantel-Cox Log-Rank & Cox PH Newton-Raphson C-Index |
 | [**monte-carlo-retirement-swr-lab**](https://github.com/TurkeyKai/monte-carlo-retirement-swr-lab) | Retirement SWR & Canadian CPP/OAS | Stochastic sequence-of-returns simulator, 4% Rule survival grid, CPP/OAS offsets & Guyton-Klinger guardrails |
@@ -83,6 +87,8 @@
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**lm-studio-earnings-sentiment-radar**](https://github.com/TurkeyKai/lm-studio-earnings-sentiment-radar) | Local LM Studio Earnings NLP | Loughran-McDonald lexicon polarity, hedging/uncertainty index, local LM Studio takeaways & warm SVG |
+| [**lm-studio-behavioral-trade-coach**](https://github.com/TurkeyKai/lm-studio-behavioral-trade-coach) | Local LM Studio Trading Coach | On-device Disposition Effect, Revenge-Trading & FOMO slippage auditor + private local LM Studio coaching |
+| [**canadian-fhsa-homebuyer-planner**](https://github.com/TurkeyKai/canadian-fhsa-homebuyer-planner) | Canadian FHSA + HBP + LM Studio | FHSA ($40k cap), RRSP HBP ($60k), ON/Toronto LTT rebates, CMHC + 8% PST, OSFI B-20 & LM Studio advisor |
 | [**lm-studio-insurance-underwriting-copilot**](https://github.com/TurkeyKai/lm-studio-insurance-underwriting-copilot) | Local LM Studio Life Underwriting | Numerical rating debit/credit Table A–H engine, risk-loaded term premiums & local LM Studio UW memos |
 | [**lm-studio-personal-budget-auditor**](https://github.com/TurkeyKai/lm-studio-personal-budget-auditor) | Local LM Studio Personal CFO | Privacy-first Canadian bank CSV categorizer, subscription leak detector, 50/30/20 & local LM Studio brief |
 | [**lm-studio-actuarial-sql-analyst**](https://github.com/TurkeyKai/lm-studio-actuarial-sql-analyst) | Local LM Studio NL-to-SQL | Privacy-first natural-language-to-SQL actuarial SQLite portfolio analyst with read-only `SELECT` safety guard |
