@@ -21,11 +21,12 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (91 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (97 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**quant-volatility-target-cta-engine**](https://github.com/TurkeyKai/quant-volatility-target-cta-engine) | Vol-Targeted CTA & TSMOM | Causal RiskMetrics EWMA volatility scaling, 20/60d time-series momentum, crisis-alpha drawdown & Sharpe |
 | [**options-gamma-scalping-hedger**](https://github.com/TurkeyKai/options-gamma-scalping-hedger) | Options Gamma Scalping + LM Studio | Dynamic delta-band re-hedging, $\frac{1}{2}\Gamma(\Delta S)^2$ vs $\Theta$ P&L attribution, RV–IV edge & LM Studio desk memo |
 | [**quant-pairs-cointegration-scanner**](https://github.com/TurkeyKai/quant-pairs-cointegration-scanner) | Universe Cointegration & Half-Life | Engle-Granger log-price OLS, Dickey-Fuller ADF $t$-stats, OU mean-reversion half-life & Z-score pair screening |
 | [**pretrade-risk-killswitch-engine**](https://github.com/TurkeyKai/pretrade-risk-killswitch-engine) | Pre-Trade Risk & Kill-Switch + LM Studio | Institutional SEC 15c3-5 order-size, notional, fat-finger, rate-limit, drawdown kill-switch & LM Studio |
@@ -42,6 +43,7 @@
 #### Category B — Credit Risk, Volatility, Factors & Quantitative Portfolio Tools
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**ois-swap-yield-curve-bootstrapper**](https://github.com/TurkeyKai/ois-swap-yield-curve-bootstrapper) | OIS / Par Swap Curve + LM Studio | Exact discount factors $P(0,T)$, continuous zero rates, 1Y forwards, IRS MTM/DV01 & local LM Studio brief |
 | [**lm-studio-quant-alpha-factor-auditor**](https://github.com/TurkeyKai/lm-studio-quant-alpha-factor-auditor) | Alpha Factor IC/IR Auditor + LM Studio | Spearman Rank IC, ICIR, 1/5/10/20d alpha decay, Q5–Q1 quintile Sharpe, turnover & local LM Studio brief |
 | [**garch-gjr-volatility-forecaster**](https://github.com/TurkeyKai/garch-gjr-volatility-forecaster) | GARCH(1,1) & GJR-GARCH Volatility | Pure-Python QML Nelder-Mead solver, leverage effect $\gamma$, multi-horizon term structure & 99% VaR/ES |
 | [**backtest-overfit-pbo-auditor**](https://github.com/TurkeyKai/backtest-overfit-pbo-auditor) | Backtest Overfitting PBO + LM Studio | CSCV Probability of Backtest Overfitting (PBO), Deflated Sharpe Ratio (DSR), Block Bootstrap & LM Studio |
@@ -51,7 +53,7 @@
 | [**credit-default-merton-radar**](https://github.com/TurkeyKai/credit-default-merton-radar) | Structural Credit & Default Radar | Merton/KMV Distance-to-Default solver, Altman Z-Score, implied spreads & Basel Vasicek 99.9% Credit VaR |
 | [**credit-scorecard-woe-iv-engine**](https://github.com/TurkeyKai/credit-scorecard-woe-iv-engine) | Retail Credit Scorecard + LM Studio | WoE/IV screening, IRLS logistic regression, PDO 300–850 scaling, AUC/Gini/KS & local LM Studio brief |
 | [**macro-yield-recession-monitor**](https://github.com/TurkeyKai/macro-yield-recession-monitor) | Macro Yield-Curve & Fed Monitor | NY Fed Estrella-Mishkin probit, Sahm Rule unemployment trigger, Taylor Rule policy stance & warm SVG |
-| [**quant-backtest-tearsheet**](https://github.com/TurkeyKai/quant-backtest-tearsheet) | Strategy Backtesting & Tearsheet | Zero look-ahead next-bar execution, costs/slippage, Sharpe/Sortino/Calmar & SVG tearsheets |
+| [**quant-backtest-tearsheet**](https://github.com/TurkeyKai/quant-backtest-tearsheet) | Strategy Backtesting & LM Studio | Zero look-ahead next-bar execution, costs/slippage, Sharpe/Sortino/Calmar, SVG tearsheets & LM Studio review |
 | [**portfolio-optimizer-risk-parity**](https://github.com/TurkeyKai/portfolio-optimizer-risk-parity) | Multi-Asset Allocation & LM Studio | Ledoit-Wolf shrinkage, Max-Sharpe, Risk Parity (ERC), Black-Litterman, trade sheets & LM Studio IC brief |
 | [**fixed-income-bond-analytics**](https://github.com/TurkeyKai/fixed-income-bond-analytics) | Fixed Income, ALM & LM Studio | YTM, Duration, Convexity, DV01, Z-Spread, KRDs, Redington Immunization & local LM Studio ALM brief |
 | [**treasury-yield-curve-pca-lab**](https://github.com/TurkeyKai/treasury-yield-curve-pca-lab) | Treasury Yield Curve PCA | Pure-Python Jacobi PCA (Level, Slope, Curvature) & PCA-neutral 2s5s10s butterfly DV01 hedge weights |
@@ -65,6 +67,8 @@
 #### Category C — Actuarial Science, IFRS 17, Pensions, Reinsurance & Derivatives
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**actuarial-profit-testing-life-engine**](https://github.com/TurkeyKai/actuarial-profit-testing-life-engine) | Life Insurance Profit Testing | SOA ALTAM cash-flow profit vector, profit signature $\Pi_t$, new-business strain, NPV, profit margin & IRR |
+| [**lm-studio-actuarial-model-validation-auditor**](https://github.com/TurkeyKai/lm-studio-actuarial-model-validation-auditor) | OSFI E-23 / SR 11-7 + LM Studio | Population Stability Index (PSI), out-of-time AUC/KS degradation, Brier, A/E calibration & LM Studio MRM memo |
 | [**actuarial-buhlmann-straub-credibility-lab**](https://github.com/TurkeyKai/actuarial-buhlmann-straub-credibility-lab) | Empirical Bayes Credibility Lab | Exact Bühlmann-Straub variance components ($\hat{v}$, $\hat{a}$, $k$), $Z_i$ shrinkage & Limited Fluctuation benchmarks |
 | [**ifrs17-pc-paa-lic-reserving-lab**](https://github.com/TurkeyKai/ifrs17-pc-paa-lic-reserving-lab) | IFRS 17 P&C PAA, LRC & LIC | Premium Allocation Approach (PAA) LRC, onerous Loss Component, discounted LIC, RA & insurance service result |
 | [**ifrs17-life-csm-projection-engine**](https://github.com/TurkeyKai/ifrs17-life-csm-projection-engine) | IFRS 17 BBA / CSM Roll-Forward | BEL, Risk Adjustment, Contractual Service Margin (CSM) roll-forward, onerous loss component & LM Studio |
@@ -86,12 +90,14 @@
 | [**actuarial-loss-reserving-engine**](https://github.com/TurkeyKai/actuarial-loss-reserving-engine) | P&C Loss Reserving & Solvency II | Exact Mack (1993) Chain-Ladder SE, Bornhuetter-Ferguson, Cape Cod & ODP Bootstrap VaR/TVaR |
 | [**actuarial-mortality-lee-carter**](https://github.com/TurkeyKai/actuarial-mortality-lee-carter) | Stochastic Mortality & LM Studio | Pure-Python SVD Lee-Carter calibration, $\kappa_t$ fan chart, $e_{65}$, annuity longevity shock & LM Studio memo |
 | [**insurance-glm-ratemaking-engine**](https://github.com/TurkeyKai/insurance-glm-ratemaking-engine) | P&C Frequency-Severity GLM + LM Studio | Pure-Python IRLS Poisson & Gamma GLMs, relativities, Gini/Lorenz lift, A/E deciles & LM Studio filing memo |
-| [**stochastic-vol-surface-pricer**](https://github.com/TurkeyKai/stochastic-vol-surface-pricer) | Derivatives & Stochastic Volatility | BSM 1st/2nd-order Greeks, SABR smile calibration, Heston Fourier & Antithetic MC, CRR American |
+| [**stochastic-vol-surface-pricer**](https://github.com/TurkeyKai/stochastic-vol-surface-pricer) | Derivatives, Vol Surface & LM Studio | BSM 1st/2nd-order Greeks, SABR smile, Heston Fourier & Antithetic MC, CRR American & LM Studio desk brief |
 | [**economic-scenario-risk-lab**](https://github.com/TurkeyKai/economic-scenario-risk-lab) | ESG & Life ALM Solvency | Nelson-Siegel-Svensson yield curve, Vasicek/CIR short rates, Gompertz-Makeham & 20Y ALM ruin |
 
 #### Category D — Local LM Studio AI Agents, Canadian Finance & Automation Workflows
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**canadian-rent-vs-buy-wealth-sim**](https://github.com/TurkeyKai/canadian-rent-vs-buy-wealth-sim) | Canadian Rent vs Buy + LM Studio | Ontario/Toronto double LTT, semi-annual mortgage, PRE tax-free sale vs ETF compounding & local LM Studio advisor |
+| [**canadian-gis-oas-retirement-clawback-lab**](https://github.com/TurkeyKai/canadian-gis-oas-retirement-clawback-lab) | Canadian GIS 50% Trap + LM Studio | Maps 50%–70% GIS/OAS EMTR cliff, RRIF vs zero-clawback TFSA lifetime benefit gain & local LM Studio advisor |
 | [**canadian-smith-manoeuvre-simulator**](https://github.com/TurkeyKai/canadian-smith-manoeuvre-simulator) | Canadian Smith Manoeuvre + LM Studio | Readvanceable HELOC mortgage conversion, CRA deductible interest refunds, hurdle return & local LM Studio advisor |
 | [**canadian-corporate-salary-dividend-optimizer**](https://github.com/TurkeyKai/canadian-corporate-salary-dividend-optimizer) | Canadian CCPC Salary vs Dividend | Ontario SBD (12.2%), double-sided CPP1/CPP2, non-eligible DTC, RRSP room, retained cash & local LM Studio CPA memo |
 | [**lm-studio-10k-redflag-forensic-auditor**](https://github.com/TurkeyKai/lm-studio-10k-redflag-forensic-auditor) | 10-K Forensic M-Score + LM Studio | 8-ratio Beneish M-Score, Sloan Accruals, CFO/NI cash conversion red flags & local LM Studio 10-K diligence brief |
