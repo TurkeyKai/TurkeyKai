@@ -21,11 +21,12 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (142 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (147 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**quant-cross-asset-momentum-carry-lab**](https://github.com/TurkeyKai/quant-cross-asset-momentum-carry-lab) | Cross-Asset Momentum & Carry | 6-asset time-series momentum + FX/rates carry risk parity, inverse-vol sizing, Sharpe & warm SVG |
 | [**options-calendar-diagonal-spread-lab**](https://github.com/TurkeyKai/options-calendar-diagonal-spread-lab) | Options Calendar & Diagonal + LM Studio | Front/back IV backwardation, net Theta/Vega/Delta, tent PnL at expiry & local LM Studio vol brief |
 | [**quant-liquidity-adjusted-cvar-allocator**](https://github.com/TurkeyKai/quant-liquidity-adjusted-cvar-allocator) | Liquidity-Adjusted CVaR Allocator | 10-day 99% Expected Shortfall (CVaR) + bid-ask spread liquidation cost optimization & warm SVG |
 | [**monte-carlo-barrier-autocall-hedger**](https://github.com/TurkeyKai/monte-carlo-barrier-autocall-hedger) | Autocallable Barrier Hedger + LM Studio | Discrete autocall/knock-in GBM MC, daily delta re-hedging, TC slippage drag & local LM Studio exotics brief |
@@ -41,7 +42,7 @@
 | [**quant-pairs-cointegration-scanner**](https://github.com/TurkeyKai/quant-pairs-cointegration-scanner) | Universe Cointegration & Half-Life | Engle-Granger log-price OLS, Dickey-Fuller ADF $t$-stats, OU mean-reversion half-life & Z-score pair screening |
 | [**pretrade-risk-killswitch-engine**](https://github.com/TurkeyKai/pretrade-risk-killswitch-engine) | Pre-Trade Risk & Kill-Switch + LM Studio | Institutional SEC 15c3-5 order-size, notional, fat-finger, rate-limit, drawdown kill-switch & LM Studio |
 | [**options-gex-dealer-radar**](https://github.com/TurkeyKai/options-gex-dealer-radar) | Options GEX & Dealer + LM Studio | Dealer Gamma Exposure (GEX), Zero-Gamma Flip, Call/Put Walls, Vanna (VEX) & local LM Studio memo |
-| [**options-iron-condor-payoff-lab**](https://github.com/TurkeyKai/options-iron-condor-payoff-lab) | Multi-Leg Options Payoff & POP | Iron Condor / Strangle / Vertical spreads, exact BSM net Greeks, lognormal POP & warm SVG payoff curve |
+| [**options-iron-condor-payoff-lab**](https://github.com/TurkeyKai/options-iron-condor-payoff-lab) | Multi-Leg Options + LM Studio | Iron Condor / Strangle / Vertical spreads, exact BSM net Greeks, lognormal POP & local LM Studio memo |
 | [**svi-implied-vol-surface-lab**](https://github.com/TurkeyKai/svi-implied-vol-surface-lab) | Gatheral Raw SVI Vol Surface | Nelder-Mead Raw SVI smile calibration, Durrleman butterfly & calendar arbitrage checks & warm SVG report |
 | [**limit-order-book-ofi-sim**](https://github.com/TurkeyKai/limit-order-book-ofi-sim) | LOB Matching & MM + LM Studio | Price-Time Priority LOB, Micro-Price, OFI, Avellaneda-Stoikov skew & local LM Studio desk memo |
 | [**almgren-chriss-optimal-execution-sim**](https://github.com/TurkeyKai/almgren-chriss-optimal-execution-sim) | Optimal Execution + LM Studio | Exact Almgren-Chriss (2000) liquidation trajectory vs TWAP & U-shaped VWAP, IS SVG & local LM Studio TCA brief |
@@ -53,6 +54,7 @@
 #### Category B — Credit Risk, Volatility, Factors & Quantitative Portfolio Tools
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**fixed-income-fra-ois-basis-pricer**](https://github.com/TurkeyKai/fixed-income-fra-ois-basis-pricer) | FRA & OIS Multi-Curve + LM Studio | Separates OIS discounting from IBOR/SOFR basis spreads, FRA NPV, DV01 & local LM Studio desk memo |
 | [**callable-bond-bdt-oas-lattice-pricer**](https://github.com/TurkeyKai/callable-bond-bdt-oas-lattice-pricer) | Callable Bond BDT OAS + LM Studio | Recombining lognormal short-rate tree, exact OAS solver, embedded call, negative convexity & LM Studio desk brief |
 | [**sovereign-bond-liquidity-stress-var-lab**](https://github.com/TurkeyKai/sovereign-bond-liquidity-stress-var-lab) | FRTB Liquidity-Adjusted VaR (LVaR) | BDSS exogenous bid-ask spread tail + endogenous market-impact liquidation cost across 10d–60d FRTB horizons |
 | [**commodity-futures-roll-yield-curve-lab**](https://github.com/TurkeyKai/commodity-futures-roll-yield-curve-lab) | Commodities Roll Yield + LM Studio | Contango vs backwardation log roll carry, implied convenience yield, long/short carry ranking & LM Studio brief |
@@ -70,7 +72,7 @@
 | [**copula-tail-risk-var-engine**](https://github.com/TurkeyKai/copula-tail-risk-var-engine) | Copula Tail-Dependence VaR/ES | Gaussian, Student-$t$ & Clayton copulas, tail dependence $\lambda_L$, 99% VaR/ES & LM Studio risk brief |
 | [**credit-default-merton-radar**](https://github.com/TurkeyKai/credit-default-merton-radar) | Structural Credit & Default Radar | Merton/KMV Distance-to-Default solver, Altman Z-Score, implied spreads & Basel Vasicek 99.9% Credit VaR |
 | [**credit-scorecard-woe-iv-engine**](https://github.com/TurkeyKai/credit-scorecard-woe-iv-engine) | Retail Credit Scorecard + LM Studio | WoE/IV screening, IRLS logistic regression, PDO 300–850 scaling, AUC/Gini/KS & local LM Studio brief |
-| [**macro-yield-recession-monitor**](https://github.com/TurkeyKai/macro-yield-recession-monitor) | Macro Yield-Curve & Fed Monitor | NY Fed Estrella-Mishkin probit, Sahm Rule unemployment trigger, Taylor Rule policy stance & warm SVG |
+| [**macro-yield-recession-monitor**](https://github.com/TurkeyKai/macro-yield-recession-monitor) | Macro Yield-Curve + LM Studio | NY Fed Estrella-Mishkin probit, Sahm Rule trigger, Taylor Rule stance & local LM Studio macro brief |
 | [**quant-backtest-tearsheet**](https://github.com/TurkeyKai/quant-backtest-tearsheet) | Strategy Backtesting & LM Studio | Zero look-ahead next-bar execution, costs/slippage, Sharpe/Sortino/Calmar, SVG tearsheets & LM Studio review |
 | [**portfolio-optimizer-risk-parity**](https://github.com/TurkeyKai/portfolio-optimizer-risk-parity) | Multi-Asset Allocation & LM Studio | Ledoit-Wolf shrinkage, Max-Sharpe, Risk Parity (ERC), Black-Litterman, trade sheets & LM Studio IC brief |
 | [**fixed-income-bond-analytics**](https://github.com/TurkeyKai/fixed-income-bond-analytics) | Fixed Income, ALM & LM Studio | YTM, Duration, Convexity, DV01, Z-Spread, KRDs, Redington Immunization & local LM Studio ALM brief |
@@ -85,6 +87,8 @@
 #### Category C — Actuarial Science, IFRS 17, Pensions, Reinsurance & Derivatives
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**actuarial-motor-telematics-glm-tweedie-lab**](https://github.com/TurkeyKai/actuarial-motor-telematics-glm-tweedie-lab) | Tweedie Pure-Premium GLM + LM Studio | Pure-Python compound Poisson-Gamma IRLS ($p\in(1,2)$), telematics relativities, Gini & LM Studio |
+| [**actuarial-aggregate-stop-loss-wang-pricer**](https://github.com/TurkeyKai/actuarial-aggregate-stop-loss-wang-pricer) | Aggregate Stop-Loss & Panjer | Exact Panjer recursion $E[(S-d)_+]$ stop-loss pricing, Wang risk loading & warm SVG curve |
 | [**ifrs17-gmm-vfa-onerous-tester**](https://github.com/TurkeyKai/ifrs17-gmm-vfa-onerous-tester) | IFRS 17 VFA vs GMM + LM Studio | CSM roll-forward, onerous contract loss-component grouping, asset-return shock & local LM Studio memo |
 | [**actuarial-annuity-mortality-duration-lab**](https://github.com/TurkeyKai/actuarial-annuity-mortality-duration-lab) | Annuity Mortality Duration & Convexity | Gompertz-Makeham annuity EPV, mortality-adjusted Macaulay/Modified duration & -15% $q_x$ longevity shock |
 | [**actuarial-frequency-severity-deductible-engine**](https://github.com/TurkeyKai/actuarial-frequency-severity-deductible-engine) | Deductible LEV, LER & ILF + LM Studio | Exact Pareto Limited Expected Value $E[\min(X,d)]$, Loss Elimination Ratio, ILF & local LM Studio memo |
@@ -108,7 +112,7 @@
 | [**actuarial-ruin-theory-cramer-lundberg**](https://github.com/TurkeyKai/actuarial-ruin-theory-cramer-lundberg) | Cramér-Lundberg Ruin & Panjer | Lundberg adjustment coefficient $R$, exact Exponential ruin, Panjer recursion & XoL reinsurance MC |
 | [**pension-db-funding-alm-simulator**](https://github.com/TurkeyKai/pension-db-funding-alm-simulator) | DB Pension PBO & ALM Glidepath | Projected Benefit Obligation (PBO), funding ratio, stochastic 15Y Monte Carlo fan chart & LDI glidepath |
 | [**survival-kaplan-meier-cox-actuary**](https://github.com/TurkeyKai/survival-kaplan-meier-cox-actuary) | Actuarial Survival & Policy Lapse | Kaplan-Meier (Greenwood 95% CI), Nelson-Aalen, Mantel-Cox Log-Rank & Cox PH Newton-Raphson C-Index |
-| [**monte-carlo-retirement-swr-lab**](https://github.com/TurkeyKai/monte-carlo-retirement-swr-lab) | Retirement SWR & Canadian CPP/OAS | Stochastic sequence-of-returns simulator, 4% Rule survival grid, CPP/OAS offsets & Guyton-Klinger guardrails |
+| [**monte-carlo-retirement-swr-lab**](https://github.com/TurkeyKai/monte-carlo-retirement-swr-lab) | Retirement SWR + CPP/OAS + LM Studio | Stochastic sequence-of-returns simulator, 4% Rule, CPP/OAS offsets, guardrails & local LM Studio CFP |
 | [**solvency-ii-scr-capital-aggregator**](https://github.com/TurkeyKai/solvency-ii-scr-capital-aggregator) | Solvency II BSCR + LM Studio | EIOPA Standard Formula correlation-matrix BSCR aggregator, diversification benefit & local LM Studio ORSA memo |
 | [**telematics-ubi-auto-pricing-lab**](https://github.com/TurkeyKai/telematics-ubi-auto-pricing-lab) | UBI Auto Telematics + LM Studio | Driving behavior risk scorer, Bühlmann credibility ($Z$) renewal pricing & local LM Studio underwriting brief |
 | [**health-insurance-pmpm-capitation-lab**](https://github.com/TurkeyKai/health-insurance-pmpm-capitation-lab) | Health PMPM, AV & Stop-Loss + LM Studio | Utilization × unit-cost PMPM capitation, Bronze–Platinum AV, specific stop-loss & local LM Studio memo |
@@ -128,6 +132,7 @@
 #### Category D — Local LM Studio AI Agents, Canadian Finance & Automation Workflows
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**canadian-capital-gains-inclusion-tax-lab**](https://github.com/TurkeyKai/canadian-capital-gains-inclusion-tax-lab) | Canadian Cap Gains & CDA + LM Studio | 50% vs 66.67% above-C$250k inclusion delta, CCPC Capital Dividend Account credit & LM Studio CPA |
 | [**canadian-resp-vs-tfsa-grant-optimizer**](https://github.com/TurkeyKai/canadian-resp-vs-tfsa-grant-optimizer) | Canadian RESP vs TFSA + LM Studio | 20% CESG (C$7,200 cap) + C$50k lifetime limit vs TFSA, EAP student tax & local LM Studio CFP memo |
 | [**canadian-tfsa-vs-fhsa-vs-rrsp-allocator**](https://github.com/TurkeyKai/canadian-tfsa-vs-fhsa-vs-rrsp-allocator) | Canadian TFSA vs FHSA vs RRSP + LM Studio | After-tax terminal wealth across METR regimes, tax-refund reinvestment, FHSA homebuyer edge & LM Studio |
 | [**canadian-sole-prop-vs-corp-ei-planner**](https://github.com/TurkeyKai/canadian-sole-prop-vs-corp-ei-planner) | Canadian Sole Prop vs CCPC + LM Studio | Ontario personal + CPP1/CPP2 vs 12.2% CCPC SBD retained wealth, EI special-benefits breakeven & LM Studio CPA |
