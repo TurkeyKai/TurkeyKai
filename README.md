@@ -21,11 +21,13 @@
 
 ---
 
-### 🗂️ Categorized Open-Source Portfolio (137 Zero-Dependency & Production Repos)
+### 🗂️ Categorized Open-Source Portfolio (142 Zero-Dependency & Production Repos)
 
 #### Category A — Market Microstructure, Options Analytics & Statistical Arbitrage
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**options-calendar-diagonal-spread-lab**](https://github.com/TurkeyKai/options-calendar-diagonal-spread-lab) | Options Calendar & Diagonal + LM Studio | Front/back IV backwardation, net Theta/Vega/Delta, tent PnL at expiry & local LM Studio vol brief |
+| [**quant-liquidity-adjusted-cvar-allocator**](https://github.com/TurkeyKai/quant-liquidity-adjusted-cvar-allocator) | Liquidity-Adjusted CVaR Allocator | 10-day 99% Expected Shortfall (CVaR) + bid-ask spread liquidation cost optimization & warm SVG |
 | [**monte-carlo-barrier-autocall-hedger**](https://github.com/TurkeyKai/monte-carlo-barrier-autocall-hedger) | Autocallable Barrier Hedger + LM Studio | Discrete autocall/knock-in GBM MC, daily delta re-hedging, TC slippage drag & local LM Studio exotics brief |
 | [**quant-factor-neutral-stat-arb-backtester**](https://github.com/TurkeyKai/quant-factor-neutral-stat-arb-backtester) | Dollar-Neutral Residual Stat-Arb | Cross-sectional demeaned residual reversal, zero look-ahead execution, turnover, Sharpe & warm SVG |
 | [**equity-dispersion-correlation-arb-engine**](https://github.com/TurkeyKai/equity-dispersion-correlation-arb-engine) | Equity Dispersion & Correlation Arb + LM Studio | Index vs single-stock weighted variance, Implied vs Realized Correlation Risk Premium (CRP), Vega-neutral basket PnL & LM Studio |
@@ -38,10 +40,10 @@
 | [**options-gamma-scalping-hedger**](https://github.com/TurkeyKai/options-gamma-scalping-hedger) | Options Gamma Scalping + LM Studio | Dynamic delta-band re-hedging, $\frac{1}{2}\Gamma(\Delta S)^2$ vs $\Theta$ P&L attribution, RV–IV edge & LM Studio desk memo |
 | [**quant-pairs-cointegration-scanner**](https://github.com/TurkeyKai/quant-pairs-cointegration-scanner) | Universe Cointegration & Half-Life | Engle-Granger log-price OLS, Dickey-Fuller ADF $t$-stats, OU mean-reversion half-life & Z-score pair screening |
 | [**pretrade-risk-killswitch-engine**](https://github.com/TurkeyKai/pretrade-risk-killswitch-engine) | Pre-Trade Risk & Kill-Switch + LM Studio | Institutional SEC 15c3-5 order-size, notional, fat-finger, rate-limit, drawdown kill-switch & LM Studio |
-| [**options-gex-dealer-radar**](https://github.com/TurkeyKai/options-gex-dealer-radar) | Options GEX & Dealer Positioning | Dealer Gamma Exposure (GEX), Zero-Gamma Flip, Call/Put Walls, Vanna (VEX), CSV chain import & warm SVG |
+| [**options-gex-dealer-radar**](https://github.com/TurkeyKai/options-gex-dealer-radar) | Options GEX & Dealer + LM Studio | Dealer Gamma Exposure (GEX), Zero-Gamma Flip, Call/Put Walls, Vanna (VEX) & local LM Studio memo |
 | [**options-iron-condor-payoff-lab**](https://github.com/TurkeyKai/options-iron-condor-payoff-lab) | Multi-Leg Options Payoff & POP | Iron Condor / Strangle / Vertical spreads, exact BSM net Greeks, lognormal POP & warm SVG payoff curve |
 | [**svi-implied-vol-surface-lab**](https://github.com/TurkeyKai/svi-implied-vol-surface-lab) | Gatheral Raw SVI Vol Surface | Nelder-Mead Raw SVI smile calibration, Durrleman butterfly & calendar arbitrage checks & warm SVG report |
-| [**limit-order-book-ofi-sim**](https://github.com/TurkeyKai/limit-order-book-ofi-sim) | LOB Matching & Market Making | Price-Time Priority LOB, Micro-Price, Order Flow Imbalance (OFI) & Avellaneda-Stoikov inventory skew |
+| [**limit-order-book-ofi-sim**](https://github.com/TurkeyKai/limit-order-book-ofi-sim) | LOB Matching & MM + LM Studio | Price-Time Priority LOB, Micro-Price, OFI, Avellaneda-Stoikov skew & local LM Studio desk memo |
 | [**almgren-chriss-optimal-execution-sim**](https://github.com/TurkeyKai/almgren-chriss-optimal-execution-sim) | Optimal Execution + LM Studio | Exact Almgren-Chriss (2000) liquidation trajectory vs TWAP & U-shaped VWAP, IS SVG & local LM Studio TCA brief |
 | [**crypto-funding-rate-arb-sim**](https://github.com/TurkeyKai/crypto-funding-rate-arb-sim) | Delta-Neutral Funding Carry + LM Studio | Spot vs perpetual swap 8h funding-rate carry backtester with fees, APR, Sharpe & local LM Studio memo |
 | [**barrier-option-dupire-mc-lab**](https://github.com/TurkeyKai/barrier-option-dupire-mc-lab) | Exotic Barriers + LM Studio | Exact Reiner-Rubinstein closed-form, Brownian-bridge MC, In-Out Parity & local LM Studio pin-risk desk memo |
@@ -83,6 +85,8 @@
 #### Category C — Actuarial Science, IFRS 17, Pensions, Reinsurance & Derivatives
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**ifrs17-gmm-vfa-onerous-tester**](https://github.com/TurkeyKai/ifrs17-gmm-vfa-onerous-tester) | IFRS 17 VFA vs GMM + LM Studio | CSM roll-forward, onerous contract loss-component grouping, asset-return shock & local LM Studio memo |
+| [**actuarial-annuity-mortality-duration-lab**](https://github.com/TurkeyKai/actuarial-annuity-mortality-duration-lab) | Annuity Mortality Duration & Convexity | Gompertz-Makeham annuity EPV, mortality-adjusted Macaulay/Modified duration & -15% $q_x$ longevity shock |
 | [**actuarial-frequency-severity-deductible-engine**](https://github.com/TurkeyKai/actuarial-frequency-severity-deductible-engine) | Deductible LEV, LER & ILF + LM Studio | Exact Pareto Limited Expected Value $E[\min(X,d)]$, Loss Elimination Ratio, ILF & local LM Studio memo |
 | [**actuarial-workers-comp-retro-rating-lab**](https://github.com/TurkeyKai/actuarial-workers-comp-retro-rating-lab) | NCCI Retro Rating & Table M Lab | Bounded retrospective premium $(b+CL)T$, Table M $\psi(r)-\phi(r)=r-1$ balance check & warm SVG |
 | [**actuarial-claim-inflation-ibnr-separator**](https://github.com/TurkeyKai/actuarial-claim-inflation-ibnr-separator) | Claim Inflation & Calendar-Year IBNR + LM Studio | Separates development LDFs vs calendar-year super-imposed inflation, naive vs inflation-adjusted IBNR gap & LM Studio |
@@ -112,7 +116,7 @@
 | [**variable-annuity-gmdb-pricer**](https://github.com/TurkeyKai/variable-annuity-gmdb-pricer) | Variable Annuity GMDB & CTE | Stochastic Return-of-Premium vs Annual Ratchet GMDB rider valuation, fair fee (bps) & CTE70/CTE90 reserves |
 | [**parametric-weather-insurance-pricer**](https://github.com/TurkeyKai/parametric-weather-insurance-pricer) | Parametric Weather + LM Studio | Heat CDD, Prairie Drought & Hurricane Wind index contracts, Rate-on-Line (RoL) & local LM Studio brief |
 | [**cat-bond-wang-transform-pricer**](https://github.com/TurkeyKai/cat-bond-wang-transform-pricer) | Catastrophe Bonds (ILS) + LM Studio | Compound Poisson-Pareto ILS tranches priced via Wang (2000) Distortion Transform, Lane spreads & local LM Studio memo |
-| [**reinsurance-treaty-stack-optimizer**](https://github.com/TurkeyKai/reinsurance-treaty-stack-optimizer) | Multi-Layer Reinsurance Stack | Quota Share + Per-Risk XoL (paid reinstatements) + Aggregate Stop-Loss optimizing Net 1-in-100Y VaR/TVaR |
+| [**reinsurance-treaty-stack-optimizer**](https://github.com/TurkeyKai/reinsurance-treaty-stack-optimizer) | Multi-Layer Reinsurance + LM Studio | Quota Share + Per-Risk XoL + Aggregate Stop-Loss optimizing Net 1-in-100Y VaR/TVaR & LM Studio memo |
 | [**workers-comp-experience-mod-lab**](https://github.com/TurkeyKai/workers-comp-experience-mod-lab) | NCCI Workers' Comp E-Mod | Exact NCCI primary/excess split-point E-Mod formula, 70% medical-only ERA & frequency-vs-severity analysis |
 | [**evt-catastrophe-reinsurance-pricer**](https://github.com/TurkeyKai/evt-catastrophe-reinsurance-pricer) | EVT Catastrophe & XoL + LM Studio | Peaks-Over-Threshold GPD PWM, 1-in-100/250Y PML, Excess-of-Loss (XoL) RoL pricing & local LM Studio memo |
 | [**actuarial-loss-reserving-engine**](https://github.com/TurkeyKai/actuarial-loss-reserving-engine) | P&C Loss Reserving & Solvency II | Exact Mack (1993) Chain-Ladder SE, Bornhuetter-Ferguson, Cape Cod & ODP Bootstrap VaR/TVaR |
@@ -124,6 +128,7 @@
 #### Category D — Local LM Studio AI Agents, Canadian Finance & Automation Workflows
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
+| [**canadian-resp-vs-tfsa-grant-optimizer**](https://github.com/TurkeyKai/canadian-resp-vs-tfsa-grant-optimizer) | Canadian RESP vs TFSA + LM Studio | 20% CESG (C$7,200 cap) + C$50k lifetime limit vs TFSA, EAP student tax & local LM Studio CFP memo |
 | [**canadian-tfsa-vs-fhsa-vs-rrsp-allocator**](https://github.com/TurkeyKai/canadian-tfsa-vs-fhsa-vs-rrsp-allocator) | Canadian TFSA vs FHSA vs RRSP + LM Studio | After-tax terminal wealth across METR regimes, tax-refund reinvestment, FHSA homebuyer edge & LM Studio |
 | [**canadian-sole-prop-vs-corp-ei-planner**](https://github.com/TurkeyKai/canadian-sole-prop-vs-corp-ei-planner) | Canadian Sole Prop vs CCPC + LM Studio | Ontario personal + CPP1/CPP2 vs 12.2% CCPC SBD retained wealth, EI special-benefits breakeven & LM Studio CPA |
 | [**canadian-ccpc-cda-rdtoh-tax-ledger**](https://github.com/TurkeyKai/canadian-ccpc-cda-rdtoh-tax-ledger) | Canadian CCPC CDA & NERDTOH + LM Studio | Form T2054 tax-free capital dividends, 75% Part III penalty guard, 38.33% NERDTOH refund & local LM Studio CPA |
